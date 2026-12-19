@@ -108,4 +108,3 @@ Number of seconds after which a proxy is considered unresponsive during
 autodetection. This parameter is unused when `autodetect` is set to false.
 
 Default value: `$apt_cacher_ng::client::params::timeout`
-
